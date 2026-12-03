@@ -100,7 +100,7 @@
 </div>
 
 ## ⚡ Recent Public Activity
-- `Push` on **bitWithKunal** · 2026-10-31
+_quiet lately, most work is private_
 
 ## 🧠 Philosophy
 `Automation over repetition` · `Tools over scripts` · `Config-driven (JSON > hardcode)` · `Engineer-first UX` · `Ship it, then polish it`
@@ -109,7 +109,7 @@
 PD Master (unified PD dashboard) · UPF Tool · LogicVerse AI · TclForge v2 · Plugin system for web tools
 
 <div align="center">
-<sub>Auto-built 2026-12-02 09:36 UTC · 9 public repos · edit <code>projects.json</code> to change tools &amp; ratings</sub>
+<sub>Auto-built 2026-12-03 13:58 UTC · 9 public repos · edit <code>projects.json</code> to change tools &amp; ratings</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%"/>
 </div>
